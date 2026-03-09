@@ -1,8 +1,8 @@
-import pic_about_me_1 from "../assets/wesley_1.JPG"
+import pic_about_me_1 from "../assets/wesley_1.jpg"
 import pic_about_me_2 from "../assets/wesley_2.jpg"
 import pic_about_me_3 from "../assets/wesley_3.jpg"
 
-function AboutMe(){
+function AboutMe(){ 
     return (<>
         <div className="page-content">
             <div className="container">
